@@ -1,4 +1,6 @@
 <Solution>
   <Folder Name="/Services/" />
-  <Folder Name="/Services/Catalog/" />
+  <Folder Name="/Services/Catalog/" Id="944acc7e-4ffc-a2a2-09e1-98a62c66f8db">
+    <Project Path="Services/Catalog/CatalogAPI/CatalogAPI.csproj" Id="663b7625-a974-437f-87f7-577b3dcb6050" />
+  </Folder>
 </Solution>
