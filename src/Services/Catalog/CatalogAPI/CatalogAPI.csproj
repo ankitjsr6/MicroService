@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Carter" Version="8.2.1" />
+    <PackageReference Include="Carter" Version="8.2.0" />
     <PackageReference Include="Mapster" Version="10.0.0" />
     <PackageReference Include="Marten" Version="8.37.1" />
     <PackageReference Include="MediatR" Version="12.2.0" />
@@ -19,14 +19,8 @@
 
   <ItemGroup>
     <Folder Include="Data\" />
-    <Folder Include="Exceptions\" />
-    <Folder Include="Data\" />
-    <Folder Include="Exceptions\" />
+    <Folder Include="NewFolder\" />
     <Folder Include="Products\DeleteProduct\" />
-    <Folder Include="Products\GetProductById\" />
-    <Folder Include="Products\GetProducts\" />
-    <Folder Include="Products\GetProductByCategory\" />
-    <Folder Include="Products\UpdateProduct\" />
   </ItemGroup>
 
   <ItemGroup>

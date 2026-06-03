@@ -3,6 +3,9 @@
     <Project Path="BuildingBlocks/BuildingBlock/BuildingBlock.csproj" Id="5ca573c4-f7b2-4692-bc31-2bfcb36bb0f7" />
   </Folder>
   <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/" Id="3ffbb971-74fa-4fd8-81d1-47dcefb3bb50">
+    <Project Path="Services/Basket/BasketAPI/BasketAPI.csproj" Id="9e140ad1-282d-4d60-a672-54fe0b929e81" />
+  </Folder>
   <Folder Name="/Services/Catalog/" Id="944acc7e-4ffc-a2a2-09e1-98a62c66f8db">
     <Project Path="Services/Catalog/CatalogAPI/CatalogAPI.csproj" Id="663b7625-a974-437f-87f7-577b3dcb6050" />
   </Folder>
